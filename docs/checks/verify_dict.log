@@ -1,0 +1,65 @@
+verify_dict.py  2026-12-07 22:11:24
+root=E:\AI接单\Clawhunt-3\delivery\work\2369\repo
+
+[PASS] files.exist | missing=none
+[PASS] xlsx.sheets | sheets=字段字典,状态流转,枚举
+[PASS] xlsx.headers.fields | cols=11
+[PASS] xlsx.headers.transitions | cols=8
+[PASS] xlsx.headers.enums | cols=5
+[PASS] md.headers.fields | cols=11
+[PASS] md.headers.transitions | cols=8
+[PASS] md.headers.enums | cols=5
+[PASS] fields.xlsx_md_rows_equal | xlsx=35 md=35
+[PASS] fields.unique | count=35
+[PASS] fields.count_ge_20 | count=35
+[PASS] fields.cells_non_empty | empty=none
+[PASS] fields.sources | sources=AI 抽取,用户填写,系统生成
+[PASS] fields.editable_flag | checked=35
+[PASS] ac1.status_field_enum | enum=draft,pending_review,published,matching,closed,deal_done
+[PASS] ac1.status_field_readonly | editable=否
+[PASS] ac1.status_enum_six | keys=draft,pending_review,published,matching,closed,deal_done
+[PASS] ac1.status_enum_labels | checked=6
+[PASS] ac1.transitions_rows_equal | xlsx=11 md=11
+[PASS] ac1.transitions_ge_8 | count=11
+[PASS] ac1.transitions_states_valid | bad=none
+[PASS] ac1.transitions_cover_all_sources | covered=closed,deal_done,draft,matching,pending_review,published
+[PASS] ac1.transitions_cover_all_targets | covered=closed,deal_done,draft,matching,pending_review,published
+[PASS] ac1.transitions_required_edges | missing=none
+[PASS] ac1.transitions_cells_non_empty | empty=none
+[PASS] ac1.transitions_roles | bad=none
+[PASS] ac1.transitions_revert_flag | bad=none
+[PASS] ac1.transitions_contact_precondition | draft->pending_review 与 review 前置条件写明联系方式拦截
+[PASS] ac1.transitions_contact_side_effect | published->matching 副作用写明档案授权
+[PASS] ac2.budget_field_single | fields=budget_tier
+[PASS] ac2.budget_type_enum | type=enum
+[PASS] ac2.budget_tiers_four | tiers=tier_s,tier_m,tier_l,tier_x
+[PASS] ac2.budget_enum_sheet | keys=tier_s,tier_m,tier_l,tier_x
+[PASS] ac2.budget_enum_no_digits | tier_labels_and_notes_contain_no_number
+[PASS] ac2.no_amount_in_field_names | fields=none
+[PASS] ac2.no_amount_in_field_text | cells=none
+[PASS] ac2.no_amount_in_xlsx | hits=none
+[PASS] ac2.amount_only_in_negative_context | lines=none
+[PASS] ac2.md_states_budget_tier_only | text=预算只记分档，不记具体金额
+[PASS] ac3.zero_contact_fields | fields=none
+[PASS] ac3.section_exists | heading=7. 联系方式边界
+[PASS] ac3.anti_examples_listed | listed=10/10 missing=none
+[PASS] ac3.member_profile_rule | rule=contact_lives_in_member_profile_only
+[PASS] ac3.whitelist_present | whitelist=35 fields=35
+[PASS] ac3.whitelist_matches_fields | diff=none
+[PASS] ac3.payload_matches_whitelist | keys=35 whitelist=35 diff=none
+[PASS] ac3.payload_no_contact | keys=none
+[PASS] ac3.payload_status_valid | status=published
+[PASS] validity.default_60 | default=60
+[PASS] validity.range_7_180 | range=7–180 的整数
+[PASS] validity.expires_derived | default=published_at + valid_days 天
+[PASS] validity.md_mentions_60 | text=默认 60 天
+[PASS] ai.confirmed_flag | confirmed_by_member=True
+[PASS] ai.field_keys_subset | fields=8 diff=none
+[PASS] ai.confidence_range | checked=8
+[PASS] ai.no_contact_keys | keys=none
+[PASS] ai.md_example_matches | example=embedded_in_md
+[PASS] ai.schema_documents_confirmed | schema_keys=confirmed_by_member,confirmed_fields
+[PASS] md.reproducible | chars=16933/16933
+
+checks=59 failed=0
+DICT_CHECK_OK

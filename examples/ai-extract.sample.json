@@ -1,0 +1,52 @@
+{
+  "extractor_version": "ai-extract-2026.11",
+  "extracted_at": "2026-12-07T10:12:00Z",
+  "fields": {
+    "entry_type": {
+      "value": "demand",
+      "confidence": 0.93
+    },
+    "demand_type_tag_id": {
+      "value": "tag_demand_oem_parts",
+      "confidence": 0.81
+    },
+    "industry_code": {
+      "value": "C29",
+      "confidence": 0.88
+    },
+    "target_market": {
+      "value": [
+        "cn_mainland"
+      ],
+      "confidence": 0.9
+    },
+    "cooperation_mode": {
+      "value": [
+        "oem",
+        "joint_dev"
+      ],
+      "confidence": 0.76
+    },
+    "budget_tier": {
+      "value": "tier_m",
+      "confidence": 0.64
+    },
+    "window_start_date": {
+      "value": "2026-12-15",
+      "confidence": 0.7
+    },
+    "window_end_date": {
+      "value": "2027-03-31",
+      "confidence": 0.7
+    }
+  },
+  "confirmed_by_member": true,
+  "confirmed_at": "2026-12-08T01:52:00Z",
+  "confirmed_fields": [
+    "entry_type",
+    "demand_type_tag_id",
+    "industry_code",
+    "target_market",
+    "budget_tier"
+  ]
+}
